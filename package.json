@@ -1,0 +1,15 @@
+{
+  "name": "postman-api-testing-assignment",
+  "version": "1.0.0",
+  "description": "Bai tap kiem thu API bang Postman va Newman.",
+  "private": true,
+  "scripts": {
+    "test:postman": "node -e \"require('fs').mkdirSync('reports',{recursive:true})\" && newman run postman/jsonplaceholder.postman_collection.json -e postman/jsonplaceholder.postman_environment.json --reporters cli,json --reporter-json-export reports/newman-results.json",
+    "test:postman:html": "node -e \"require('fs').mkdirSync('reports',{recursive:true})\" && newman run postman/jsonplaceholder.postman_collection.json -e postman/jsonplaceholder.postman_environment.json --reporters cli,json,htmlextra --reporter-json-export reports/newman-results.json --reporter-htmlextra-export reports/newman-report.html",
+    "test:postman:htmml": "npm run test:postman:html"
+  },
+  "devDependencies": {
+    "newman": "^6.2.1",
+    "newman-reporter-htmlextra": "^1.23.1"
+  }
+}
