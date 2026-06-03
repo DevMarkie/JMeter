@@ -1,3 +1,17 @@
-node_modules/
+# JMeter generated files
+*.jtl
 *.log
-~$*
+*.hprof
+reports/html-report/
+reports/*-html-report/
+reports/*.csv
+reports/*.xml
+
+# Local tools
+tools/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
